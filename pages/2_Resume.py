@@ -7,7 +7,7 @@ st.subheader("🎓 Education")
 st.write("""
 *Institute of Aeronautics and Space Studies, Blida*  
 "Field: Air Operations  
-  2022 - Present
+  
 """)
 
 # Experience

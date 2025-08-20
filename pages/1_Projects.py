@@ -1,4 +1,5 @@
 import streamlit as st 
+st.title (" My Projects 💼")
 st.write(" I started learning python reacently because i like turning ideas into functional ,user-friendly apps , i have already built small projects like aviation app ,to do list , chekpiont app and others : ")
 col1 , col2 , col3  = st.columns(3)
 #----------------------------------------------------
